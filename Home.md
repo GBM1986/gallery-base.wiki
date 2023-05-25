@@ -1,4 +1,15 @@
-# generateGrid
+# Dependencies og variabler
+
+## variabler
+
+myImage en array der indeholder relative url til billeder i img mappen husk relativ til HTML filen.
+
+myApp  reference til app dom element 
+
+
+
+
+## generateGrid
 
 Build en galleri
 
